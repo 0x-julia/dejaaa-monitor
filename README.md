@@ -102,6 +102,16 @@ Routescan (Avalanche) and Stellar Horizon require no API key.
 
 ---
 
+## Current Snapshot (May 2026)
+
+- **30 holders** across 4 chains
+- **$8.01M** total tracked value
+- **NAV:** $1.031861 per token
+- Top 5 wallets hold **97.24%** of tracked supply
+- 3 new positions detected including a $1M+ Solana whale entry
+
+---
+
 ## Roadmap
 
 **Near term**
